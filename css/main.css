@@ -1,0 +1,13 @@
+@import url(./styles.css);
+@import "tailwindcss";
+
+@theme {
+  --color-primary-100: #ffc971;
+  --color-primary-200: #ffb627;
+  --color-primary-600: #e2711d;
+  --color-primary-900: #cc5803;
+}
+
+h1 {
+    color: red;
+}
